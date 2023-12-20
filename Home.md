@@ -7,7 +7,7 @@ Voxpool is a gain-pooling automatic mixing plugin for processing multitracked di
 
 ## How it works
 
-Voxpool is an automatic mixing tool that helps with **noise reduction**, **clarity enhancement**, and **volume leveling of vocal sources**, ideal for scenarios involving multiple speakers each using their own mic, particularly when participating in unscripted discussion.
+Voxpool is an automatic mixing tool that helps with **noise reduction**, **clarity enhancement**, and **volume leveling** of vocal sources, ideal for scenarios involving multiple speakers each using their own mic, particularly when participating in unscripted discussion.
 
 Voxpool uses a relatively common technique in live sound and broadcast workflows called "**gain pooling**." Input channels share a gain pool, and the total gain for the system can never be greater than 1—**all induced volume changes are subtractive**. 
 
