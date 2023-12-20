@@ -39,7 +39,7 @@ Many DAWS allow you to route directly from other channels into these busses, for
 
 ![ableton routing](img/004.png)
 
-Other DAWs, such as **Reaper**, only allow channel-to-channel routing. In that case, you'll need to create a multichannel audio channel, and route each input to one of its own channels. The, Reaper allows you to route from each of these inputs into one of the plugin's inputs:
+Other DAWs, such as **Reaper**, only allow channel-to-channel routing. In that case, you'll need to create a multichannel audio channel, and route each input to one of its own channels. Then, Reaper allows you to route from each of these inputs into one of the plugin's inputs:
 
 ![reaper plugin patching](img/005.png)
 
@@ -57,7 +57,7 @@ Since voxpool sums its inputs, it is ideally placed at the final stage of signal
 
 ### White noise gating
 
-One somewhat common technique used with many automixers is the white noise gating technique. To use this, you will need a set of inputs that has reasonably consistent background noise. The concept is simple: 
+One somewhat common technique used with many automixers is the white noise gating technique. To use this, you will need a set of inputs that have reasonably consistent background noise. The concept is simple: 
 
 1. Route a channel of white noise into voxpool, and turn off its output. 
 1. Adjust its weight so the level comes in louder than the background noise, but safely below the level of dialogue.
